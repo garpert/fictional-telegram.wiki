@@ -1,0 +1,3 @@
+Agile-Scrum Interview Questions to a Company from a Candidate Posted on March 8, 2016 I recently went for a job interview with a company and wanted to know how evolved they were with respect to agile practices. So using the Agile manifesto I created a series of questions to ask them in the interview to rank how evolved they were in following Agile/Scrum processes.
+
+I think if you are looking at your own company you could use these as a method to judge your own progress in your journey into Agile/Scrum.
