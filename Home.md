@@ -18,26 +18,45 @@ numbers, sometimes punctuation)
 to obscure characters from Unicode. 
 The output is fully cut-n-pastable text.
 qaz.wtf
+
 Alex Ovenden
+
 07:46
+
 Alex Ovenden
+
 I mean the website itself is in my too hard basket.  
 That display of the url image seems to happen automatically in 
 facebook and, more recently, in hotmail, too.
+
 Garry Pert
+
 08:10
+
 Garry Pert
-Noy teally that hard if for example you want to 
+
+Now really that hard if for example you want to 
+
 have a single word...lets say '𝔀𝓸𝓻𝓭' you would simply 
+
 open a second window in your browser and use 
+
 qaz.wtf/u/convert.cgi? (from your bookmarks) to 
-generate the italic text then insert it into facebook chat.  
-As for the correct use of 𝙞𝙩𝙖𝙡𝙞𝙘𝙨 
-I must admit to needing to have this defined for me 
+
+generate the italic text then insert it into facebook chat.
+ 
+As for the correct use of 𝙞𝙩𝙖𝙡𝙞𝙘𝙨
+
+I must admit to needing to have this defined for me
+ 
 http://grammar.yourdictionary.com/punctuation/when/when-to-italicize.html
+
 Unicode Text Converter
-Convert plain text (letters, sometimes numbers, sometimes punctuation) 
-to obscure characters from Unicode. The output is fully cut-n-pastable text.
+
+Convert plain text (letters, sometimes numbers, sometimes punctuation)
+ 
+to obscure characters from Unicode.
+The output is fully cut-n-pastable text.
 qaz.wtf
 
 Write a reply...
