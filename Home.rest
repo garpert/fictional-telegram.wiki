@@ -61,3 +61,4 @@ qaz.wtf
 
 Write a reply...
 
+```C#<p><em>Amphiboly</em> is a&nbsp;<a href="http://grammar.about.com/od/fh/g/fallacyterm.htm" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="1">fallacy</a>&nbsp;of relevance that relies on an <a href="http://grammar.about.com/od/terms/g/ambiguity.htm" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="2">ambiguous</a> word or <a href="http://grammar.about.com/od/fh/g/grammarterm.htm" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="3">grammatical structure</a> to confuse or mislead an <a href="http://grammar.about.com/od/ab/g/audiencterm.htm" data-component="link" data-source="inlineLink" data-type="internalLink" data-ordinal="4">audience</a>. Adjective: <em>amphibolous</em>. Also known as&nbsp;<em>amphibology</em>.</p>```
