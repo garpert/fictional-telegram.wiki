@@ -1,0 +1,1 @@
+> That display of the url image seems to > happen automatically in facebook and, more recently, in hotmail, too.
